@@ -1,0 +1,44 @@
+.elementor-32 .elementor-element.elementor-element-21626d3{--display:flex;--min-height:200px;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--gap:20px 20px;--row-gap:20px;--column-gap:20px;--overlay-opacity:0.09;--padding-top:90px;--padding-bottom:160px;--padding-left:0px;--padding-right:0px;}.elementor-32 .elementor-element.elementor-element-21626d3:not(.elementor-motion-effects-element-type-background), .elementor-32 .elementor-element.elementor-element-21626d3 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:transparent;background-image:linear-gradient(276deg, var( --e-global-color-primary ) 49%, var( --e-global-color-accent ) 44%);}.elementor-32 .elementor-element.elementor-element-21626d3::before, .elementor-32 .elementor-element.elementor-element-21626d3 > .elementor-background-video-container::before, .elementor-32 .elementor-element.elementor-element-21626d3 > .e-con-inner > .elementor-background-video-container::before, .elementor-32 .elementor-element.elementor-element-21626d3 > .elementor-background-slideshow::before, .elementor-32 .elementor-element.elementor-element-21626d3 > .e-con-inner > .elementor-background-slideshow::before, .elementor-32 .elementor-element.elementor-element-21626d3 > .elementor-motion-effects-container > .elementor-motion-effects-layer::before{background-color:var( --e-global-color-secondary );background-image:url("../../../../wp-content/uploads/2025/11/bg.webp");--background-overlay:'';background-position:bottom center;background-repeat:no-repeat;background-size:cover;}.elementor-32 .elementor-element.elementor-element-21626d3 > .elementor-shape-bottom svg, .elementor-32 .elementor-element.elementor-element-21626d3 > .e-con-inner > .elementor-shape-bottom svg{width:calc(136% + 1.3px);height:93px;transform:translateX(-50%) rotateY(180deg);}.elementor-widget-breadcrumbs{font-family:var( --e-global-typography-secondary-font-family ), Sans-serif;font-weight:var( --e-global-typography-secondary-font-weight );}.elementor-32 .elementor-element.elementor-element-dccf4f7.elementor-element{--align-self:flex-start;}.elementor-32 .elementor-element.elementor-element-dccf4f7{color:#FFFFFF;}.elementor-32 .elementor-element.elementor-element-dccf4f7 a{color:#FFFFFF;}.elementor-widget-heading .elementor-heading-title{font-family:var( --e-global-typography-primary-font-family ), Sans-serif;font-weight:var( --e-global-typography-primary-font-weight );color:var( --e-global-color-primary );}.elementor-32 .elementor-element.elementor-element-0e940de.elementor-element{--align-self:flex-start;}.elementor-32 .elementor-element.elementor-element-0e940de .elementor-heading-title{font-family:"Inter", Sans-serif;font-size:60px;font-weight:900;color:#FFFFFF;}.elementor-32 .elementor-element.elementor-element-6cb0977.elementor-element{--align-self:flex-start;}.elementor-32 .elementor-element.elementor-element-6cb0977 .elementor-heading-title{font-family:"Noto Sans", Sans-serif;font-size:20px;font-weight:300;line-height:32px;color:#FFFFFF;}@media(min-width:768px){.elementor-32 .elementor-element.elementor-element-21626d3{--content-width:1340px;}}/* Start custom CSS for container, class: .elementor-element-21626d3 */#van-hero {
+    position: relative;
+    background-position: -400px center;
+    animation: vanDriveIn 0.9s ease-out forwards;
+}
+
+/* Smoke element */
+#van-hero::after {
+    content: "";
+    position: absolute;
+    right: 80px;  /* adjust this to match muffler position */
+    bottom: 60px;
+    width: 18px;
+    height: 18px;
+    background: radial-gradient(circle, rgba(255,255,255,0.6) 40%, rgba(255,255,255,0) 100%);
+    opacity: 0;
+    border-radius: 50%;
+    animation: smoke 0.6s ease-out forwards;
+  animation: smoke 0.8s ease-out infinite;
+animation-delay: 1s;
+ /* triggers after van stops */
+}
+
+@keyframes vanDriveIn {
+    0% {
+        background-position: -400px center;
+        opacity: 0;
+    }
+    100% {
+        background-position: right center;
+        opacity: 1;
+    }
+}
+
+@keyframes smoke {
+    0% {
+        opacity: 0;
+        transform: translateY(0) scale(0.6);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-20px) scale(1.6);
+    }
+}/* End custom CSS */
