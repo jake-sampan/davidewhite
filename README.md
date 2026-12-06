@@ -13,7 +13,8 @@ Then open http://localhost:8000.
 ## Differences from the WordPress site
 
 - Forms are turned off and show a notice when submitted.
+- Every page shows a small "Static preview copy" label.
 - Pages are marked `noindex` so search engines skip this copy.
 - The Google Maps API key was removed, so maps do not load.
-- Third-party embeds (reviews, booking) still load from their own services. A booking sent through the embed would reach the real account.
+- The online booking embed is turned off. Review and map widgets from third parties still load from their own services.
 - WordPress search, login and editing do not exist in a static site.
